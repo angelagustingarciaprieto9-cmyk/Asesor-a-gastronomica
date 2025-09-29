@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pizzería/Restaurante — Sabor auténtico en tu mesa</title>
+  <meta name="description" content="Pizzería artesanal con masa de fermentación lenta. Reservaciones por WhatsApp, servicio para llevar y domicilio." />
+  <meta property="og:title" content="Pizzería/Restaurante — Sabor auténtico" />
+  <meta property="og:description" content="Masa de larga fermentación, ingredientes frescos y horno profesional." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Tu+Foto+Hero" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root { --max: 1100px; --pad: 16px; --brand:#0f766e; --dark:#0b0b0b; --light:#f7f7f7; --muted:#6b7280; }
+    * { box-sizing: border-box; }
+    html, body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color:#111; background:#fff; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { position: sticky; top:0; backdrop-filter: blur(8px); background: rgba(255,255,255,.8); border-bottom:1px solid #eee; z-index: 10; }
+    .bar { max-width: var(--max); margin:0 auto; padding: 12px var(--pad); display:flex; align-items:center; justify-content:space-between; }
+    .logo { display:flex; align-items:center; gap:10px; font-weight:700; }
+    .logo img { width:32px; height:32px; border-radius:8px; object-fit:cover; }
+    nav a { margin-left:14px; font-weight:600; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:10px; font-weight:700; border:1px solid var(--brand); background:var(--brand); color:#fff; }
+    .btn.outline { background: transparent; color: var(--brand); }
+    .hero { position:relative; min-height:72vh; display:grid; place-items:center; overflow:hidden; }
+    .hero::before { content:""; position:absolute; inset:0; background:url('https://images.unsplash.com/photo-1541745537413-b804c0cda2b1?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat; filter:brightness(.6); }
+    .hero .inner { position:relative; z-index:1; color:#fff; text-align:center; padding: 0 var(--pad); max-width:850px; }
+    .hero h1 { font-size: clamp(28px, 5vw, 56px); margin:0 0 10px; }
+    .hero p { font-size: clamp(16px, 2.2vw, 20px); opacity:.95; margin:0 0 20px; }
+    .wrap { max-width: var(--max); margin: 50px auto; padding: 0 var(--pad); }
+    .grid { display:grid; grid-template-columns: 1fr; gap:20px; }
+    @media (min-width: 860px) { .grid-2 { grid-template-columns: 1fr 1fr; } .grid-3 { grid-template-columns: repeat(3, 1fr);} }
+    section h2 { font-size: clamp(22px, 3vw, 32px); margin:0 0 8px; }
+    .muted { color: var(--muted); }
+    .card { border:1px solid #eee; border-radius:14px; padding:18px; background:#fff; }
+    .menu-item { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px dashed #eee; }
+    .menu-item:last-child { border-bottom:none; }
+    .price { font-weight:700; white-space:nowrap; margin-left:10px; }
+    .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; background:#ecfeff; color:#0e7490; border:1px solid #a5f3fc; }
+    .hours { display:grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+    footer { background:#0b0b0b; color:#fff; padding: 36px var(--pad); margin-top: 60px; }
+    .foot { max-width: var(--max); margin:0 auto; display:grid; gap:18px; }
+    .map { width: 100%; height: 350px; border:0; border-radius:14px; }
+    .cta-row { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+    small { color:#94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="logo">
+        <!-- Cambia la imagen del logo -->
+        <img src="https://via.placeholder.com/64.png?text=Logo" alt="Logo" />
+        <span>Tu Marca</span>
+      </div>
+      <nav>
+        <a href="#menu">Menú</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a class="btn" href="https://wa.me/5215555555555?text=Hola%20quiero%20reservar" target="_blank" rel="noopener">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Presentación">
+      <div class="inner">
+        <span class="pill">Artesanal • Horno profesional</span>
+        <h1>Pizza de larga fermentación y sabores de temporada</h1>
+        <p>Masas con biga, ingredientes frescos y una barra de bebidas que combina perfecto con cada rebanada.</p>
+        <div class="cta-row">
+          <!-- Cambia el número de WhatsApp -->
+          <a class="btn" href="https://wa.me/5215555555555?text=Hola%20quiero%20reservar" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+          <a class="btn outline" href="#menu">Ver menú</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="wrap">
+      <h2>Menú destacado</h2>
+      <p class="muted">Cámbialo por tus platillos reales y precios.</p>
+      <div class="card">
+        <div class="menu-item">
+          <div><strong>Margherita</strong><br><small>Salsa de jitomate San Marzano, mozzarella, albahaca.</small></div>
+          <div class="price">$140</div>
+        </div>
+        <div class="menu-item">
+          <div><strong>Pepperoni</strong><br><small>Mozzarella, pepperoni crujiente, toque de miel picante.</small></div>
+          <div class="price">$165</div>
+        </div>
+        <div class="menu-item">
+          <div><strong>Cuatro Quesos</strong><br><small>Mozzarella, gorgonzola, parmesano, provolone.</small></div>
+          <div class="price">$180</div>
+        </div>
+        <div class="menu-item">
+          <div><strong>Veggie de temporada</strong><br><small>Verduras asadas, aceite de ajo, perejil.</small></div>
+          <div class="price">$170</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="horarios" class="wrap grid grid-2">
+      <div>
+        <h2>Horarios</h2>
+        <div class="card">
+          <div class="hours">
+            <div>Lunes</div><div>13:00–22:00</div>
+            <div>Martes</div><div>13:00–22:00</div>
+            <div>Miércoles</div><div>13:00–22:00</div>
+            <div>Jueves</div><div>13:00–23:00</div>
+            <div>Viernes</div><div>13:00–23:30</div>
+            <div>Sábado</div><div>13:00–23:30</div>
+            <div>Domingo</div><div>13:00–21:00</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <div class="card">
+          <!-- Sustituye dirección y teléfono -->
+          <p><strong>Dirección:</strong> Calle Ejemplo 123, Col. Centro, CDMX</p>
+          <p><strong>Tel:</strong> <a href="tel:+525555555555">+52 55 5555 5555</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/5215555555555" target="_blank" rel="noopener">Chatea aquí</a></p>
+          <p><strong>Instagram:</strong> <a href="#" target="_blank" rel="noopener">@tu_marca</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="wrap">
+      <h2>¿Dónde estamos?</h2>
+      <p class="muted">Reemplaza el mapa por el de tu ubicación.</p>
+      <iframe class="map" loading="lazy" allowfullscreen
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.566...">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <strong>Tu Marca</strong><br />
+        <small>© <span id="year"></span> Todos los derechos reservados.</small>
+      </div>
+      <div>
+        <small>Hecho con amor y buenos ingredientes. | <a href="#menu">Menú</a> | <a href="#ubicacion">Ubicación</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
